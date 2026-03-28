@@ -1,7 +1,7 @@
 import { useRef } from 'react';
 import { motion } from 'framer-motion';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
-import { backgrounds } from '../data/backgrounds';
+import { backgroundAssets } from '../data/backgrounds';
 
 interface BackgroundCarouselProps {
   selected: string;
@@ -38,15 +38,15 @@ export function BackgroundCarousel({ selected, onSelect }: BackgroundCarouselPro
           className="flex gap-3 overflow-x-auto px-8 py-1 scrollbar-hide"
           style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
         >
-          {backgrounds.map((bg, i) => (
+          {backgroundAssets.map(({ full, thumb }, i) => (
             <motion.button
-              key={bg}
+              key={full}
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
               transition={{ delay: i * 0.03, duration: 0.2 }}
-              onClick={() => onSelect(bg)}
+              onClick={() => onSelect(full)}
               className={`flex-shrink-0 w-24 h-18 border-4 overflow-hidden transition-all ${
-                selected === bg
+                selected === full
                   ? 'border-black shadow-[var(--shadow-brutal-sm)] scale-105'
                   : 'border-black/40 hover:border-black'
               }`}
@@ -54,10 +54,13 @@ export function BackgroundCarousel({ selected, onSelect }: BackgroundCarouselPro
               whileTap={{ scale: 0.95 }}
             >
               <img
-                src={bg}
+                src={thumb}
                 alt=""
                 className="w-full h-full object-cover"
+                width={280}
+                height={158}
                 loading="lazy"
+                decoding="async"
               />
             </motion.button>
           ))}

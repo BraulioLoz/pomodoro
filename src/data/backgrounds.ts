@@ -17,4 +17,17 @@ const files = [
   '971577.jpg',
 ] as const;
 
-export const backgrounds: string[] = files.map((f) => publicAsset(`backgrounds/${f}`));
+export interface BackgroundAsset {
+  /** Full image for timer background */
+  full: string;
+  /** Small preview for carousel (public/backgrounds/thumbs/) */
+  thumb: string;
+}
+
+export const backgroundAssets: BackgroundAsset[] = files.map((f) => ({
+  full: publicAsset(`backgrounds/${f}`),
+  thumb: publicAsset(`backgrounds/thumbs/${f}`),
+}));
+
+/** Full-resolution URLs only (defaults, migrations) */
+export const backgrounds: string[] = backgroundAssets.map((b) => b.full);
