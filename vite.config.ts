@@ -6,7 +6,7 @@ import tailwindcss from '@tailwindcss/vite'
 function productionBase(): string {
   const full = process.env.GITHUB_REPOSITORY
   if (!full) return '/'
-  const name = full.split('/')[1]
+  const name = full.split('/')[1]?.toLowerCase()
   return name ? `/${name}/` : '/'
 }
 

@@ -1,3 +1,7 @@
+# Serves the Vite build from dist/. In the repo: Settings → Pages → Build and deployment
+# → Source must be "GitHub Actions" (not "Deploy from a branch"), or the site will show
+# the raw index.html with /src/main.tsx and the app will stay blank.
+
 name: Deploy to GitHub Pages
 
 on:
