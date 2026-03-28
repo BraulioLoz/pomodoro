@@ -24,7 +24,7 @@ function loadConfig(): AppConfig {
         selectedFont: parsed.selectedFont ?? fonts[0].value,
         dailyGoal: parsed.dailyGoal ?? 8,
         sessionsCompleted: parsed.sessionsCompleted ?? 0,
-        quote: parsed.quote ?? 'Keep moving forward, one session at a time!',
+        quote: parsed.quote ?? 'Arre arre arre, caballo que más le trote sí, caballo más le trone no!!',
         lastSessionDate: parsed.lastSessionDate ?? '',
         streak: parsed.streak ?? 0,
       };
@@ -37,7 +37,7 @@ function loadConfig(): AppConfig {
     selectedFont: fonts[0].value,
     dailyGoal: 8,
     sessionsCompleted: 0,
-    quote: 'Keep moving forward, one session at a time!',
+    quote: 'Arre arre arre, caballo que más le trote sí, caballo más le trone no!!',
     lastSessionDate: '',
     streak: 0,
   };

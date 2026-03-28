@@ -1,4 +1,5 @@
 import { useCallback, useRef } from 'react';
+import { publicAsset } from '../utils/publicAsset';
 
 export function useNotification() {
   const permissionRef = useRef<NotificationPermission>(
@@ -16,7 +17,7 @@ export function useNotification() {
   const notify = useCallback((title: string, body: string) => {
     if (typeof Notification === 'undefined') return;
     if (permissionRef.current === 'granted') {
-      new Notification(title, { body, icon: '/raton_estudiando/image.png' });
+      new Notification(title, { body, icon: publicAsset('raton_estudiando/image.png') });
     }
   }, []);
 

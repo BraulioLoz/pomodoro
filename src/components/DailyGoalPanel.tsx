@@ -1,4 +1,7 @@
+import { publicAsset } from '../utils/publicAsset';
 import { ProgressBar } from './ProgressBar';
+
+const MOUSE_IMG = publicAsset('raton_estudiando/image.png');
 
 interface DailyGoalPanelProps {
   sessionsCompleted: number;
@@ -24,7 +27,7 @@ export function DailyGoalPanel({
       <div className="bg-white/90 backdrop-blur-sm border-4 border-black p-4 shadow-[var(--shadow-brutal)] max-w-[280px]">
         <div className="flex items-center gap-3 mb-2">
           <img
-            src="/raton_estudiando/image.png"
+            src={MOUSE_IMG}
             alt="Study mouse"
             className="w-12 h-12 object-contain"
           />
@@ -56,7 +59,7 @@ export function DailyGoalPanel({
 
       <div className="flex items-center gap-3 mb-3">
         <img
-          src="/raton_estudiando/image.png"
+          src={MOUSE_IMG}
           alt="Study mouse"
           className="w-14 h-14 object-contain"
         />
