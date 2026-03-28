@@ -1,0 +1,16 @@
+export const backgrounds: string[] = [
+  '/backgrounds/1311453.jpg',
+  '/backgrounds/1348188.jpeg',
+  '/backgrounds/1351306.png',
+  '/backgrounds/1354032.png',
+  '/backgrounds/1363709.png',
+  '/backgrounds/1374980.jpg',
+  '/backgrounds/238870.jpg',
+  '/backgrounds/476288.jpg',
+  '/backgrounds/521718.jpg',
+  '/backgrounds/594870.jpg',
+  '/backgrounds/595064.jpg',
+  '/backgrounds/913746.jpg',
+  '/backgrounds/924569.png',
+  '/backgrounds/971577.jpg',
+];

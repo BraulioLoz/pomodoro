@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-header: #FFB366;
+  --color-panel-pink: #FFD6E0;
+  --color-panel-green: #D4E8D0;
+  --color-panel-orange: #FFB366;
+  --color-panel-peach: #FFE8D6;
+  --color-panel-cream: #FFF5E6;
+  --color-btn-pink: #FFD6E0;
+  --color-btn-blue: #B3D4FF;
+  --color-btn-peach: #FFD6B3;
+  --color-page-bg: #FFF0E0;
+
+  --font-patrick: 'Patrick Hand', cursive;
+  --font-cormorant: 'Cormorant Garamond', serif;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-bangers: 'Bangers', cursive;
+  --font-amatic: 'Amatic SC', cursive;
+  --font-lato: 'Lato', sans-serif;
+
+  --shadow-brutal: 6px 6px 0px 0px rgba(0, 0, 0, 1);
+  --shadow-brutal-sm: 4px 4px 0px 0px rgba(0, 0, 0, 1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  background-color: var(--color-page-bg);
+}
+
+body {
+  font-family: var(--font-patrick);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #000;
+  border-radius: 0;
+  border: 2px solid transparent;
+}
